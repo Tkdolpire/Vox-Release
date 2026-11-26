@@ -1,0 +1,54 @@
+# Vox
+
+Vox is a voice-first desk assistant for macOS. It floats on your screen, types what you say into the app you are working in, and carries out tasks on your Mac when you ask.
+
+- **Dictate.** Hold `Fn`, speak, let go. Your words are tidied and pasted where your cursor is.
+- **Instruct.** Hold `Fn` + `Shift` and say what you want done. Vox opens apps, presses buttons, fills in fields and answers questions about what is on your screen.
+- **Stay in control.** Anything beyond its own folder asks first.
+
+This repository holds the app and its updates. The source code is not here.
+
+## Download
+
+Get the newest `Vox-…-arm64.dmg` from [Releases](https://github.com/Tkdolpire/Vox-Release/releases/latest), open it and drag Vox to Applications.
+
+The app is signed and notarised by Apple, so it opens without a warning.
+
+## What it needs
+
+| What                                        | Why                                                                                                     | How to get it                    |
+| ------------------------------------------- | ------------------------------------------------------------------------------------------------------- | -------------------------------- |
+| A Mac with Apple silicon, macOS 13 or later | The speech engine runs on Apple's own chips. Vox has been used on macOS 27; older versions are untried. |                                  |
+| Claude Code, signed in                      | Tidies what you dictate and carries out what you ask, on your own Claude account                        | <https://claude.com/claude-code> |
+| `whisperkit-cli`                            | Turns speech into text, on your Mac                                                                     | `brew install whisperkit-cli`    |
+| Xcode command line tools                    | Vox builds four small helpers the first time it starts                                                  | `xcode-select --install`         |
+
+Optional: Chrome with the Claude in Chrome extension, for tasks inside web pages.
+
+## First start
+
+1. In System Settings, Keyboard, set "Press Globe key to" to **Do Nothing**, so macOS leaves the Fn key to Vox.
+2. Open Vox. It shows a card for each of the four permissions it needs (Microphone, Accessibility, Input Monitoring and Screen Recording), says why it asks, and opens the right list in System Settings. macOS may quit Vox when one is switched on; open it again and it carries on.
+3. A short tour then shows where everything is.
+
+Vox has no Dock icon. Its menu bar item opens it and quits it. If something is missing, Settings, Health says what and how to fix it. The speech engine downloads its model the first time it runs.
+
+## Updates
+
+Vox keeps itself up to date. It asks this page a few times a day whether a newer version exists, downloads it in the background, and installs it when Vox next quits or when you press "Restart to update". It never restarts by itself. Settings, General has the switch.
+
+## Privacy
+
+- Your speech is turned into text on your Mac.
+- The text goes to Claude, through your own Claude Code, to be tidied or carried out. With the tidy-up switched off, dictation never leaves the Mac.
+- A screenshot is taken only when you give an instruction, never while dictating.
+- The update check sends nothing about you or what you say.
+- Everything Vox keeps (settings, history, recordings, its log) is in the `Vox` folder in your home folder, on your Mac only. Settings, Privacy says what is kept and for how long.
+
+## Removing it
+
+Quit Vox from its menu bar item and move it from Applications to the Bin. To remove what it kept as well, delete the `Vox` folder in your home folder and `~/Library/Application Support/Vox`.
+
+## Problems
+
+Open an issue in this repository. Leave out anything you dictated: Vox's log may contain it.
