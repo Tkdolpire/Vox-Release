@@ -14,6 +14,19 @@ Get the newest `Vox-…-arm64.dmg` from [Releases](https://github.com/Tkdolpire/
 
 The app is signed and notarised by Apple, so it opens without a warning.
 
+## Set up with Claude Code
+
+Vox runs on Claude Code, so Claude Code can also set it up with you. Open it in Terminal (type `claude`) and paste:
+
+```text
+Help me install and set up Vox on this Mac.
+Read https://raw.githubusercontent.com/Tkdolpire/Vox-Release/main/SETUP.md and follow it.
+Take me through it one step at a time, check each step on my Mac before the next,
+and ask me before you install or change anything.
+```
+
+It checks what your Mac already has, installs what is missing once you say yes, and tells you where to click for the things only you can do, such as the four permissions and signing in to Claude. The same page answers questions afterwards: [SETUP.md](SETUP.md) has the steps and the questions people ask.
+
 ## What it needs
 
 | What                                        | Why                                                                                                     | How to get it                    |
