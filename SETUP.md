@@ -137,7 +137,7 @@ When both work, setup is done. A short tour in Vox shows the rest; "Take the tou
 
 **How do I quit it?** From its menu bar item. It has no Dock icon.
 
-**How does it update?** By itself. It checks a few times a day, downloads in the background, and installs when Vox next quits or when you press "Restart to update" in Settings, General. It never restarts on its own.
+**How does it update?** By itself. It checks a few times a day and downloads a new version in the background. Then it offers it in its bubble, with a button that restarts Vox; an offer you put aside comes back the next day. You can also press "Restart to update" in Settings, General, or leave it: it installs when Vox next quits. It never restarts on its own.
 
 **What does it cost?** The download is free. What Vox asks of Claude counts against your own Claude plan or billing, like the rest of what Claude Code does. Settings, Claude shows what pays for it.
 
