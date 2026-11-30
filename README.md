@@ -4,6 +4,7 @@ Vox is a voice-first desk assistant for macOS. It floats on your screen, types w
 
 - **Dictate.** Hold `Fn`, speak, let go. Your words are tidied and pasted where your cursor is.
 - **Instruct.** Hold `Fn` + `Shift` and say what you want done. Vox opens apps, presses buttons, fills in fields and answers questions about what is on your screen.
+- **Translate.** Hold `Control` and `Fn` together and the bubble shows your languages. Scroll to one and let go: from then on, what you dictate is pasted in that language.
 - **Stay in control.** Anything beyond its own folder asks first.
 
 This repository holds the app and its updates. The source code is not here.
