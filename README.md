@@ -49,7 +49,7 @@ Vox has no Dock icon. Its menu bar item opens it and quits it. If something is m
 
 ## Updates
 
-Vox keeps itself up to date. It asks this page a few times a day whether a newer version exists, downloads it in the background, and installs it when Vox next quits or when you press "Restart to update". It never restarts by itself. Settings, General has the switch.
+Vox keeps itself up to date. It asks this page a few times a day whether a newer version exists and downloads it in the background. Then it offers it in its bubble: press "Restart to update", or leave it and it installs when Vox next quits. It never restarts by itself. Settings, General has the switch.
 
 ## Privacy
 
