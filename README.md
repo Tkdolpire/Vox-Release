@@ -40,7 +40,7 @@ Vox keeps itself up to date. It asks this page a few times a day whether a newer
 ## Privacy
 
 - Your speech is turned into text on your Mac.
-- The text goes to Claude, through your own Claude Code, to be tidied or carried out. With the tidy-up switched off, dictation never leaves the Mac.
+- The text goes to Claude, through your own Claude Code, to be tidied or carried out. With the tidy-up switched off and no translation language chosen, dictation never leaves the Mac.
 - A screenshot is taken only when you give an instruction, never while dictating.
 - The update check sends nothing about you or what you say.
 - Everything Vox keeps (settings, history, recordings, its log) is in the `Vox` folder in your home folder, on your Mac only. Settings, Privacy says what is kept and for how long.
