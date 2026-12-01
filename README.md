@@ -57,6 +57,7 @@ Vox keeps itself up to date. It asks this page a few times a day whether a newer
 - The text goes to Claude, through your own Claude Code, to be tidied or carried out. With the tidy-up switched off and no translation language chosen, dictation never leaves the Mac.
 - A screenshot is taken only when you give an instruction, never while dictating.
 - The update check sends nothing about you or what you say.
+- A problem report leaves your Mac only if you send it yourself, and you read it first.
 - Everything Vox keeps (settings, history, recordings, its log) is in the `Vox` folder in your home folder, on your Mac only. Settings, Privacy says what is kept and for how long.
 
 ## Removing it
@@ -65,4 +66,6 @@ Quit Vox from its menu bar item and move it from Applications to the Bin. To rem
 
 ## Problems
 
-Open an issue in this repository. Leave out anything you dictated: Vox's log may contain it.
+When Vox notices that something went wrong, it offers to report it: press "Report it" in its bubble. You can also press "Report a problem" in Settings, Privacy at any time. Vox shows you the whole report first. It holds kinds of event, counts and timings, and nothing you said. Then it opens a new issue in your browser with the report filled in, and nothing is sent until you press Create. Issues here are public, and you need a GitHub account to send one.
+
+You can also open an issue in this repository by hand. Leave out anything you dictated: Vox's log may contain it.
