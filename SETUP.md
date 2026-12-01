@@ -161,4 +161,8 @@ For Claude. Settings, Health is the first place to look, and usually enough. If 
 
 ## Problems
 
-If something here does not match what you see, or Vox still does not work, open an issue at <https://github.com/Tkdolpire/Vox-Release/issues>. Say which step you reached and what Settings, Health shows. Leave out anything you dictated.
+If Vox runs and something in it goes wrong, report it from Vox. When Vox notices a problem itself, it offers: press "Report it" in its bubble. You can also press "Report a problem" in Settings, Privacy at any time. Vox shows you the whole report first. It holds kinds of event, counts and timings, and nothing you said. Then it opens a new issue in your browser with the report filled in, and nothing is sent until you press Create. Issues there are public, and you need a GitHub account to send one. Settings, Privacy has a switch for the offers.
+
+If something on this page does not match what you see, or Vox will not start, open an issue by hand at <https://github.com/Tkdolpire/Vox-Release/issues>. Say which step you reached and what Settings, Health shows. Leave out anything you dictated.
+
+Claude: do not build a report for the person from the log yourself. Vox's own report is made so that nothing they said is in it.
