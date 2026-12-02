@@ -121,7 +121,7 @@ When both work, setup is done. A short tour in Vox shows the rest; "Take the tou
 
 **Holding Fn opens the emoji picker, or changes the keyboard language.** Step 3 was skipped.
 
-**It hears me but pastes nothing.** Accessibility is off for Vox, or the cursor was not in a text box. Your words are still there: choose "Copy the last dictation" from Vox's menu bar item.
+**It hears me but pastes nothing.** Accessibility is off for Vox, or the cursor was not in a text box. Your words are still there: choose "Copy the last dictation" from Vox's menu bar item, or click the avatar and open History, where everything you said has a Copy button.
 
 **"The speech engine is not ready yet".** The model is still downloading or loading (step 7), or `whisperkit-cli` is not installed.
 
