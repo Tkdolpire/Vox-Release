@@ -97,9 +97,9 @@ A card turns green by itself when you come back to Vox. To see the cards again l
 
 ## Step 7. The speech model
 
-When Vox first starts, the speech engine downloads its model: about 460 MB, with no progress bar. Give it a few minutes on a normal connection. Until it is there, dictating says "The speech engine is not ready yet".
+When Vox first starts, the speech engine downloads its model: about 460 MB, with no progress bar. Give it a few minutes on a normal connection, and leave Vox open while it does. Until it is there, dictating says "The speech engine is not ready yet". If the download is cut short (Vox was quit, the connection dropped), Vox finds at its next start that the engine cannot load what is there, and has the engine fetch what is missing.
 
-Check: in Vox, Settings, Health, the "Speech engine" row says "WhisperKit warm" when it is ready, and "Loading" before that. The model lands in `~/Documents/huggingface/models/argmaxinc/whisperkit-coreml`, in a folder starting `openai_whisper-` that is about 460 MB when complete. Looking there from Terminal can make macOS ask whether Terminal may open the Documents folder; Health is the simpler check.
+Check: in Vox, Settings, Health, the "Speech engine" row says "WhisperKit warm" when it is ready. Before that it says "Downloading" while the model is fetched for the first time, "Repairing" while the files missing from a download that was cut short are fetched, and "Loading" while a model already on the Mac loads. The model lands in `~/Documents/huggingface/models/argmaxinc/whisperkit-coreml`, in a folder starting `openai_whisper-` that is about 460 MB when complete. Looking there from Terminal can make macOS ask whether Terminal may open the Documents folder; Health is the simpler check.
 
 ## Step 8. Try it
 
@@ -123,7 +123,7 @@ When both work, setup is done. A short tour in Vox shows the rest; "Take the tou
 
 **It hears me but pastes nothing.** Accessibility is off for Vox, or the cursor was not in a text box. Your words are still there: choose "Copy the last dictation" from Vox's menu bar item, or click the avatar and open History, where everything you said has a Copy button.
 
-**"The speech engine is not ready yet".** The model is still downloading or loading (step 7), or `whisperkit-cli` is not installed.
+**"The speech engine is not ready yet".** The model is still downloading or loading (step 7), or `whisperkit-cli` is not installed. If the "Speech engine" row of Health says "It keeps stopping", the reason follows it: for a model that could not be downloaded, check the connection, then quit Vox and open it again.
 
 **Health says "Not signed in to Claude".** See step 2. Settings, Claude also has a "Sign in to Claude" button that does the same.
 
