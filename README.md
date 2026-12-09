@@ -4,6 +4,7 @@ Vox is a voice-first desk assistant for macOS. It floats on your screen, types w
 
 - **Dictate.** Hold `Fn`, speak, let go. Your words are tidied and pasted where your cursor is.
 - **Instruct.** Hold `Fn` + `Shift` and say what you want done. Vox opens apps, presses buttons, fills in fields and answers questions about what is on your screen.
+- **Change it by voice.** Select some text, hold `Fn` + `Option` and say how to change it: "make this shorter", "more formal". Say "scratch that" to take the last dictation out again.
 - **Translate.** Hold `Control` and `Fn` together and the bubble shows your languages. Scroll to one and let go: from then on, what you dictate is pasted in that language.
 - **Stay in control.** Anything beyond its own folder asks first.
 
@@ -11,38 +12,38 @@ This repository holds the app and its updates. The source code is not here.
 
 ## Download
 
-Get the newest `Vox-…-arm64.dmg` from [Releases](https://github.com/Tkdolpire/Vox-Release/releases/latest), open it and drag Vox to Applications.
+Get the newest `Vox-…-arm64.dmg` from [Releases](https://github.com/Tkdolpire/Vox-Release/releases/latest), open it and drag Vox to Applications. Open Vox and its Home screen takes you through the rest. There is nothing to install in Terminal.
 
 The app is signed and notarised by Apple, so it opens without a warning.
 
-## Set up with Claude Code
+## If you get stuck
 
-Vox runs on Claude Code, so Claude Code can also set it up with you. Open it in Terminal (type `claude`) and paste:
+Hand the setup guide to Claude. In the Claude app, or in Claude Code if you have it, paste:
 
 ```text
-Help me install and set up Vox on this Mac.
+Help me get Vox working on this Mac.
 Read https://raw.githubusercontent.com/Tkdolpire/Vox-Release/main/SETUP.md and follow it.
 Take me through it one step at a time, check each step on my Mac before the next,
 and ask me before you install or change anything.
 ```
 
-It checks what your Mac already has, installs what is missing once you say yes, and tells you where to click for the things only you can do, such as the four permissions and signing in to Claude. The same page answers questions afterwards: [SETUP.md](SETUP.md) has the steps and the questions people ask.
+Claude reads the guide, works out where you got to, and tells you where to click for the things only you can do, such as the permissions and signing in to Claude. [SETUP.md](SETUP.md) has the steps and the questions people ask.
 
 ## What it needs
 
 | What                                        | Why                                                                                                     | How to get it                    |
 | ------------------------------------------- | ------------------------------------------------------------------------------------------------------- | -------------------------------- |
 | A Mac with Apple silicon, macOS 13 or later | The speech engine runs on Apple's own chips. Vox has been used on macOS 27; older versions are untried. |                                  |
-| Claude Code, signed in                      | Tidies what you dictate and carries out what you ask, on your own Claude account                        | <https://claude.com/claude-code> |
-| `whisperkit-cli`                            | Turns speech into text, on your Mac                                                                     | `brew install whisperkit-cli`    |
-| Xcode command line tools                    | Vox builds four small helpers the first time it starts                                                  | `xcode-select --install`         |
+| Claude Code, signed in                      | Tidies what you dictate and carries out what you ask, on your own Claude account                        | Vox installs it for you: press "Install Claude Code" on its Home screen, or see <https://claude.com/claude-code> |
+
+Nothing else to install. The speech engine (WhisperKit) and Vox's small helpers come inside the app.
 
 Optional: Chrome with the Claude in Chrome extension, for tasks inside web pages.
 
 ## First start
 
 1. In System Settings, Keyboard, set "Press Globe key to" to **Do Nothing**, so macOS leaves the Fn key to Vox.
-2. Open Vox. It shows a card for each of the four permissions it needs (Microphone, Accessibility, Input Monitoring and Screen Recording), says why it asks, and opens the right list in System Settings. macOS may quit Vox when one is switched on; open it again and it carries on.
+2. Open Vox. It walks you through the two permissions it needs (Microphone and Accessibility) one at a time, says why it asks, and opens the right list in System Settings; it comes back by itself once each is on. It asks for Screen Recording later, the first time you ask it to look at your screen.
 3. A short tour then shows where everything is.
 
 Vox has no Dock icon. Its menu bar item opens it and quits it. If something is missing, Settings, Health says what and how to fix it. The speech engine downloads its model the first time it runs.
